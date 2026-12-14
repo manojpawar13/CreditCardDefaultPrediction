@@ -1,8 +1,9 @@
-pandas
-numpy
+# Keep the model's training versions aligned for pickle compatibility.
+pandas==3.1.2
+numpy==2.5.5
 matplotlib
 seaborn
-scikit-learn
+scikit-learn==1.9.1
 jupyter
 ipykernel
 streamlit
